@@ -3,4 +3,4 @@ Allow: /
 
 # Portfolio demonstration site for a fictional restaurant concept.
 # Replace the sitemap URL with the live domain before deploying for a client.
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://maison-lumiere-restaurant-eight.vercel.app/sitemap.xml
