@@ -1,0 +1,230 @@
+import { images } from './images'
+import type { DietaryTag, MenuCategory, MenuCategoryId, MenuItem } from '../types'
+
+export const menuCategories: MenuCategory[] = [
+  {
+    id: 'entrees',
+    label: 'Entrées',
+    frenchLabel: 'Pour commencer',
+    description:
+      'Small plates built for the table — briny, buttery, and bright. Designed to open the evening rather than rush it.',
+    image: images.menuEntrees,
+  },
+  {
+    id: 'plates',
+    label: 'Plates',
+    frenchLabel: 'Plats principaux',
+    description:
+      'Market-led mains with classic French bones. Simple sauces, generous portions, and a little restraint on the plate.',
+    image: images.menuPlates,
+  },
+  {
+    id: 'desserts',
+    label: 'Desserts',
+    frenchLabel: 'Pour finir',
+    description:
+      'Familiar finishes, made a little lighter. Fruit, cream, chocolate, and enough texture to make the last course count.',
+    image: images.menuDesserts,
+  },
+  {
+    id: 'drinks',
+    label: 'Drinks',
+    frenchLabel: 'Vin & cocktails',
+    description:
+      'A short list of small-grower wines, classic cocktails, and low-intervention bottles chosen for the table.',
+    image: images.menuDrinks,
+  },
+]
+
+export const menuItems: MenuItem[] = [
+  {
+    id: 'oysters',
+    name: 'Oysters, mignonette & lemon',
+    description: 'Half a dozen, shucked to order, with a sharp shallot mignonette.',
+    price: 24,
+    category: 'entrees',
+    tags: ['GF'],
+  },
+  {
+    id: 'charcuterie',
+    name: 'Charcuterie de la maison',
+    description: 'Cured meats, cornichons, Dijon, and grilled sourdough.',
+    price: 22,
+    category: 'entrees',
+  },
+  {
+    id: 'beetroot',
+    name: 'Roasted beetroot & chèvre',
+    description: 'Hazelnut, watercress, and a sherry vinaigrette.',
+    price: 16,
+    category: 'entrees',
+    tags: ['V', 'GF'],
+  },
+  {
+    id: 'veloute',
+    name: 'Velouté of roasted squash',
+    description: 'Brown butter, toasted seeds, and a touch of crème fraîche.',
+    price: 15,
+    category: 'entrees',
+    tags: ['V', 'GF'],
+  },
+  {
+    id: 'salade',
+    name: 'Salade de saison',
+    description: 'Market leaves, radish, herbs, and a lemon-mustard dressing.',
+    price: 14,
+    category: 'entrees',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'onion-soup',
+    name: 'French onion soup',
+    description: 'Slow onions, beef broth, and a gruyère crouton.',
+    price: 16,
+    category: 'entrees',
+    tags: ['V'],
+  },
+  {
+    id: 'steak-frites',
+    name: 'Steak frites',
+    description: 'Dry-aged sirloin, café de Paris butter, and hand-cut frites.',
+    price: 38,
+    category: 'plates',
+  },
+  {
+    id: 'pork-chop',
+    name: 'Herb-roasted pork chop',
+    description: 'Pommes purée, cider jus, and charred greens.',
+    price: 34,
+    category: 'plates',
+    tags: ['GF'],
+  },
+  {
+    id: 'salmon',
+    name: 'Seared salmon',
+    description: 'Spring vegetables, beurre blanc, and lemon.',
+    price: 32,
+    category: 'plates',
+    tags: ['GF'],
+  },
+  {
+    id: 'coq-au-vin',
+    name: 'Coq au vin',
+    description: 'Pearl onions, lardons, mushrooms, and pommes vapeur.',
+    price: 31,
+    category: 'plates',
+  },
+  {
+    id: 'risotto',
+    name: 'Mushroom risotto',
+    description: 'Wild mushrooms, aged comté, and thyme.',
+    price: 28,
+    category: 'plates',
+    tags: ['V', 'GF'],
+  },
+  {
+    id: 'ratatouille',
+    name: 'Ratatouille & sourdough',
+    description: 'Slow-cooked summer vegetables, basil oil, and grilled bread.',
+    price: 26,
+    category: 'plates',
+    tags: ['VG'],
+  },
+  {
+    id: 'raspberry-cake',
+    name: 'Raspberry layer cake',
+    description: 'Vanilla sponge, crème fraîche, and fresh raspberries.',
+    price: 12,
+    category: 'desserts',
+    tags: ['V'],
+  },
+  {
+    id: 'panna-cotta',
+    name: 'Vanilla panna cotta',
+    description: 'Macerated strawberries and a shortbread crumb.',
+    price: 11,
+    category: 'desserts',
+    tags: ['V', 'GF'],
+  },
+  {
+    id: 'chocolate-marquise',
+    name: 'Chocolate marquise',
+    description: 'Dark chocolate, sea salt, and olive oil.',
+    price: 13,
+    category: 'desserts',
+    tags: ['V', 'GF'],
+  },
+  {
+    id: 'tarte-tatin',
+    name: 'Tarte tatin',
+    description: 'Caramelised apple, puff pastry, and crème fraîche.',
+    price: 12,
+    category: 'desserts',
+    tags: ['V'],
+  },
+  {
+    id: 'sorbet',
+    name: 'Seasonal sorbet',
+    description: 'Two scoops, chosen by the kitchen.',
+    price: 9,
+    category: 'desserts',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'house-red',
+    name: 'House red, by the glass',
+    description: 'A juicy, low-intervention pour from the Languedoc.',
+    price: 12,
+    category: 'drinks',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'champagne',
+    name: 'Champagne, by the glass',
+    description: 'Blanc de blancs, crisp and quietly celebratory.',
+    price: 18,
+    category: 'drinks',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'old-fashioned',
+    name: 'Old fashioned',
+    description: 'Rye, demerara, bitters, and an orange twist.',
+    price: 16,
+    category: 'drinks',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'french-75',
+    name: 'French 75',
+    description: 'Gin, lemon, sugar, and sparkling wine.',
+    price: 15,
+    category: 'drinks',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'sparkling-water',
+    name: 'Sparkling water & lemon',
+    description: 'Chilled, with a wedge of lemon.',
+    price: 5,
+    category: 'drinks',
+    tags: ['VG', 'GF'],
+  },
+  {
+    id: 'coffee',
+    name: 'Filter coffee',
+    description: 'A dark, gentle roast to finish.',
+    price: 5,
+    category: 'drinks',
+    tags: ['VG', 'GF'],
+  },
+]
+
+export const menuByCategory = (category: MenuCategoryId): MenuItem[] =>
+  menuItems.filter((item) => item.category === category)
+
+export const dietaryLabels: Record<DietaryTag, string> = {
+  V: 'Vegetarian',
+  VG: 'Vegan',
+  GF: 'Gluten-free',
+}

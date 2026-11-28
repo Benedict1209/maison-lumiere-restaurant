@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Portfolio demonstration site for a fictional restaurant concept.
+# Replace the sitemap URL with the live domain before deploying for a client.
+Sitemap: https://example.com/sitemap.xml
