@@ -5,7 +5,7 @@ export function WhatsAppFab() {
   return (
     <aside
       aria-label="Quick contact"
-      className="fixed bottom-5 right-5 z-40"
+      className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 sm:right-5"
     >
       <a
         href={generalWhatsAppUrl}

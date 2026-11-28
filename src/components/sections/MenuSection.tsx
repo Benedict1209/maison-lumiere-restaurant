@@ -26,7 +26,7 @@ export function MenuSection() {
   return (
     <section
       id="menu"
-      className="border-y border-line/70 bg-cream/45 py-24 sm:py-28 lg:py-32"
+      className="border-y border-line/70 bg-cream/45 py-[var(--space-section)]"
     >
       <Container>
         <SectionHeading
@@ -48,7 +48,7 @@ export function MenuSection() {
         </p>
 
         <div
-          className="no-scrollbar -mx-5 mt-9 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0"
+          className="no-scrollbar -mx-[var(--gutter)] mt-7 flex snap-x snap-mandatory gap-2 overflow-x-auto px-[var(--gutter)] pb-2 sm:mx-0 sm:mt-9 sm:flex-wrap sm:px-0"
           role="group"
           aria-label="Menu categories"
         >
@@ -62,7 +62,7 @@ export function MenuSection() {
                 onClick={() => setActiveCategory(category.id)}
                 aria-pressed={isActive}
                 className={cn(
-                  'inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border px-5 text-xs font-medium uppercase tracking-[0.14em] transition duration-300',
+                  'inline-flex min-h-11 shrink-0 snap-start items-center justify-center rounded-full border px-5 text-xs font-medium uppercase tracking-[0.14em] transition duration-300',
                   isActive
                     ? 'border-ink bg-ink text-ivory'
                     : 'border-line bg-ivory/70 text-stone hover:border-ink/30 hover:bg-ivory hover:text-ink',
@@ -74,7 +74,7 @@ export function MenuSection() {
           })}
         </div>
 
-        <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:gap-14">
+        <div className="mt-8 grid gap-10 sm:mt-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28">
               <div
@@ -84,7 +84,7 @@ export function MenuSection() {
                 <SmartImage
                   image={active.image}
                   sizes="(min-width: 1024px) 40vw, 92vw"
-                  className="aspect-[4/5]"
+                  className="aspect-[4/5] sm:aspect-[3/4]"
                 />
                 <div
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/15 to-transparent"
@@ -135,12 +135,14 @@ export function MenuSection() {
             <ul key={activeCategory} className="animate-menu-in divide-y divide-line/80">
               {items.map((item) => (
                 <li key={item.id} className="py-5 first:pt-4">
-                  <div className="flex items-baseline gap-3">
+                  <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:gap-3">
                     <h3 className="min-w-0 font-display text-xl leading-tight text-ink sm:text-[1.375rem]">
                       {item.name}
                     </h3>
-                    <span className="leader" aria-hidden="true" />
-                    <span className="shrink-0 font-display text-lg text-burgundy">
+                    <span className="hidden sm:block" aria-hidden="true">
+                      <span className="leader" />
+                    </span>
+                    <span className="font-display text-lg text-gold sm:text-burgundy">
                       {formatPrice(item.price)}
                     </span>
                   </div>

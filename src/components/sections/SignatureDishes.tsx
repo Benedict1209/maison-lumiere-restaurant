@@ -8,7 +8,7 @@ import { SmartImage } from '../ui/SmartImage'
 
 export function SignatureDishes() {
   return (
-    <section id="signatures" className="py-24 sm:py-28 lg:py-32">
+    <section id="signatures" className="py-[var(--space-section)]">
       <Container>
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <SectionHeading
@@ -26,7 +26,7 @@ export function SignatureDishes() {
 
           <a
             href="#menu"
-            className="group inline-flex shrink-0 items-center gap-2 self-start text-sm font-medium text-ink transition-colors hover:text-burgundy md:self-auto"
+            className="group inline-flex min-h-11 shrink-0 items-center gap-2 self-start text-sm font-medium text-ink transition-colors hover:text-burgundy md:self-auto"
           >
             View the full sample menu
             <ArrowRightIcon className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />

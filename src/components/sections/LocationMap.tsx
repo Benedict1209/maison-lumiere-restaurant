@@ -3,7 +3,7 @@ import { MapPinIcon } from '../ui/icons'
 export function LocationMap() {
   return (
     <div
-      className="relative aspect-[16/10] overflow-hidden border border-line bg-[#efe7da]"
+      className="relative aspect-[4/3] overflow-hidden border border-line bg-[#efe7da] sm:aspect-[16/9]"
       role="img"
       aria-label="Illustrative street map marking a fictional demo location in Old Town"
     >

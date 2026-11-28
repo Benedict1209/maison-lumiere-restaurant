@@ -12,11 +12,11 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="border-t border-line bg-cream/55 py-24 sm:py-28 lg:py-32"
+      className="border-t border-line bg-cream/55 py-[var(--space-section)]"
     >
       <Container>
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-6">
+          <div className="order-2 lg:order-1 lg:col-span-6">
             <SectionHeading
               eyebrow="06 — Visit"
               title={
@@ -81,16 +81,16 @@ export function Contact() {
             <div className="mt-7 flex flex-col gap-3 border-t border-line pt-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-7">
               <a
                 href={`tel:${site.contact.phoneHref}`}
-                className="inline-flex items-center gap-2.5 text-sm text-stone transition-colors hover:text-ink"
+                className="inline-flex min-h-11 items-center gap-2.5 text-sm text-stone transition-colors hover:text-ink"
               >
-                <PhoneIcon className="h-4 w-4 text-burgundy" />
+                <PhoneIcon className="h-4 w-4 shrink-0 text-burgundy" />
                 {site.contact.phoneDisplay}
               </a>
               <a
                 href={`mailto:${site.contact.email}`}
-                className="inline-flex items-center gap-2.5 text-sm text-stone transition-colors hover:text-ink"
+                className="inline-flex min-h-11 items-center gap-2.5 text-sm text-stone transition-colors hover:text-ink"
               >
-                <MailIcon className="h-4 w-4 text-burgundy" />
+                <MailIcon className="h-4 w-4 shrink-0 text-burgundy" />
                 {site.contact.email}
               </a>
             </div>
@@ -117,7 +117,7 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="lg:col-span-6">
+          <div className="order-1 lg:order-2 lg:col-span-6">
             <ContactForm />
           </div>
         </div>

@@ -38,7 +38,7 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
       onClose={onClose}
     >
       <div className="flex h-full flex-col">
-        <div className="flex items-center justify-between border-b border-line px-5 py-5">
+        <div className="flex items-center justify-between border-b border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-top))] sm:py-5">
           <Logo onClick={onClose} />
           <button
             type="button"
@@ -63,15 +63,15 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
                     onClick={onClose}
                     aria-current={isActive ? 'location' : undefined}
                     className={cn(
-                      'flex items-center justify-between gap-4 py-5 transition-colors',
+                      'flex min-h-14 items-center justify-between gap-3 py-3.5 transition-colors sm:min-h-16 sm:gap-4 sm:py-5',
                       isActive ? 'text-burgundy' : 'text-ink hover:text-burgundy',
                     )}
                   >
-                    <span className="flex items-baseline gap-4">
-                      <span className="eyebrow w-6 shrink-0 text-current opacity-50">
+                    <span className="flex items-baseline gap-3 sm:gap-4">
+                      <span className="eyebrow w-6 shrink-0 text-current opacity-60">
                         0{index + 1}
                       </span>
-                      <span className="font-display text-3xl leading-none">
+                      <span className="font-display text-2xl leading-none sm:text-3xl">
                         {link.label}
                       </span>
                     </span>
@@ -102,7 +102,7 @@ export function MobileMenu({ open, activeId, onClose }: MobileMenuProps) {
           </div>
         </nav>
 
-        <div className="border-t border-line px-5 py-5">
+        <div className="border-t border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:py-5">
           <p className="text-xs leading-relaxed text-stone">
             {site.contact.address.line1}
             <br />

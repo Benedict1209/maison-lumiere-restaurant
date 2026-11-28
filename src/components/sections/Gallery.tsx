@@ -12,7 +12,7 @@ export function Gallery() {
   const [activeIndex, setActiveIndex] = useState<number | null>(null)
 
   return (
-    <section id="gallery" className="py-24 sm:py-28 lg:py-32">
+    <section id="gallery" className="py-[var(--space-section)]">
       <Container>
         <SectionHeading
           eyebrow="04 — The room & the plate"
@@ -28,14 +28,14 @@ export function Gallery() {
           className="max-w-2xl"
         />
 
-        <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-4 lg:grid-cols-4">
+        <div className="mt-9 grid grid-cols-2 gap-2.5 sm:mt-12 sm:gap-4 lg:grid-cols-4">
           {galleryImages.map((image, index) => {
             const featured = index === 0
 
             return (
               <Reveal
                 key={image.id}
-                delay={Math.min(index * 55, 280)}
+                delay={Math.min(index * 40, 200)}
                 className={cn(featured && 'col-span-2 lg:row-span-2')}
               >
                 <button
@@ -67,7 +67,7 @@ export function Gallery() {
                     aria-hidden="true"
                   />
 
-                  <span className="pointer-events-none absolute right-3 top-3 inline-flex h-9 w-9 translate-y-1 items-center justify-center rounded-full border border-ivory/30 bg-ink/30 text-ivory opacity-0 backdrop-blur-sm transition duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                  <span className="pointer-events-none absolute right-2 top-2 inline-flex h-9 w-9 translate-y-1 items-center justify-center rounded-full border border-ivory/40 bg-ink/45 text-ivory opacity-0 backdrop-blur-sm transition duration-300 group-hover:translate-y-0 group-hover:opacity-100 [@media(hover:none)]:translate-y-0 [@media(hover:none)]:opacity-70 sm:right-3 sm:top-3">
                     <ArrowUpRightIcon className="h-4 w-4" />
                   </span>
 

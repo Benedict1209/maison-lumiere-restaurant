@@ -14,9 +14,9 @@ export function buttonStyles(
 ): string {
   return cn(
     'group/button inline-flex items-center justify-center gap-2.5 rounded-full border text-center font-medium transition duration-300 ease-out-expo disabled:pointer-events-none disabled:opacity-50',
-    size === 'sm' && 'px-4 py-2 text-xs',
-    size === 'md' && 'px-6 py-3 text-sm',
-    size === 'lg' && 'px-7 py-3.5 text-sm',
+    size === 'sm' && 'px-4 py-2.5 text-xs sm:py-2',
+    size === 'md' && 'px-6 py-3.5 text-sm sm:py-3',
+    size === 'lg' && 'px-7 py-4 text-sm sm:py-3.5',
     variant === 'primary' &&
       'border-burgundy bg-burgundy text-ivory shadow-[0_10px_30px_-16px_rgba(109,31,43,0.8)] hover:-translate-y-0.5 hover:border-burgundy-deep hover:bg-burgundy-deep',
     variant === 'secondary' &&

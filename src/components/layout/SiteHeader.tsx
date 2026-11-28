@@ -17,7 +17,7 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 16)
+    const onScroll = () => setScrolled(window.scrollY > 12)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -34,13 +34,13 @@ export function SiteHeader() {
 
       <header
         className={cn(
-          'fixed inset-x-0 top-0 z-50 border-b transition-all duration-500',
+          'fixed inset-x-0 top-0 z-50 border-b transition-all duration-[400ms]',
           scrolled
-            ? 'border-line/80 bg-ivory/90 backdrop-blur-xl'
+            ? 'border-line/80 bg-ivory/92 backdrop-blur-xl'
             : 'border-transparent bg-transparent',
         )}
       >
-        <Container className="flex h-20 items-center justify-between gap-6">
+        <Container className="flex h-16 items-center justify-between gap-4 sm:h-20 sm:gap-6">
           <Logo />
 
           <nav aria-label="Primary" className="hidden lg:block">

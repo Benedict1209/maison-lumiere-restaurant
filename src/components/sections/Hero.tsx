@@ -17,39 +17,35 @@ export function Hero() {
   return (
     <section
       id="top"
-      className="relative overflow-hidden pb-16 pt-28 sm:pt-32 lg:pb-24 lg:pt-36"
+      className="relative overflow-hidden pb-14 pt-20 sm:pb-16 sm:pt-28 lg:pb-24 lg:pt-36"
     >
-      <div
-        className="pointer-events-none absolute -right-40 top-4 h-[520px] w-[520px] rounded-full bg-gold/10 blur-3xl"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute -left-48 bottom-0 h-[420px] w-[420px] rounded-full bg-burgundy/5 blur-3xl"
-        aria-hidden="true"
-      />
+      <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
+        <div className="absolute -right-40 top-4 h-[420px] w-[420px] rounded-full bg-gold/10 blur-3xl sm:h-[520px] sm:w-[520px]" />
+        <div className="absolute -left-48 bottom-0 h-[340px] w-[340px] rounded-full bg-burgundy/5 blur-3xl sm:h-[420px] sm:w-[420px]" />
+      </div>
 
       <Container>
-        <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-10">
+        <div className="grid items-center gap-10 sm:gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-6">
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
               <DemoBadge />
               <span className="eyebrow">Contemporary French</span>
             </div>
 
-            <h1 className="display-1 mt-7">
+            <h1 className="display-1 mt-5 sm:mt-7">
               Seasonal French cooking,{' '}
               <em className="font-light italic text-burgundy">
                 quietly luminous.
               </em>
             </h1>
 
-            <p className="body-lg mt-7 max-w-lg">
+            <p className="body-lg mt-5 sm:mt-7 max-w-lg">
               A portfolio concept for a small, modern French restaurant —
               market-led plates, a considered wine list, and a room designed for
               long evenings.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-7 grid gap-3 sm:mt-8 sm:flex sm:flex-wrap sm:items-center">
               <ButtonLink
                 href={generalWhatsAppUrl}
                 external
@@ -70,26 +66,28 @@ export function Hero() {
               </ButtonLink>
             </div>
 
-            <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-line pt-6">
+            <dl className="mt-8 grid max-w-lg grid-cols-3 gap-3 border-t border-line pt-5 sm:mt-10 sm:gap-4 sm:pt-6">
               {facts.map((fact) => (
                 <div key={fact.label}>
-                  <dt className="eyebrow">{fact.label}</dt>
-                  <dd className="mt-1.5 text-sm font-medium text-ink">
+                  <dt className="eyebrow text-[0.5625rem] sm:text-[0.6875rem]">
+                    {fact.label}
+                  </dt>
+                  <dd className="mt-1.5 text-xs font-medium text-ink sm:text-sm">
                     {fact.value}
                   </dd>
                 </div>
               ))}
             </dl>
 
-            <p className="mt-6 text-xs leading-relaxed text-stone">
+            <p className="mt-5 text-[0.6875rem] leading-relaxed text-stone sm:mt-6 sm:text-xs">
               {site.contact.address.note}
             </p>
           </div>
 
           <div className="lg:col-span-6">
-            <div className="relative mx-auto max-w-[580px]">
+            <div className="relative mx-auto max-w-[580px] lg:max-w-[620px]">
               <div
-                className="absolute -inset-3 border border-gold/30 sm:-inset-4"
+                className="absolute -inset-2 border border-gold/30 sm:-inset-4"
                 aria-hidden="true"
               />
               <div className="relative">
@@ -97,10 +95,10 @@ export function Hero() {
                   image={images.heroDining}
                   priority
                   sizes="(min-width: 1024px) 46vw, 92vw"
-                  className="aspect-[4/3]"
+                  className="aspect-[4/3] sm:aspect-[3/2] lg:aspect-[4/3]"
                 />
 
-                <div className="absolute bottom-4 left-4 w-28 border-4 border-ivory shadow-[0_20px_50px_-20px_rgba(23,19,15,0.55)] sm:bottom-5 sm:left-5 sm:w-40">
+                <div className="absolute bottom-3 left-3 w-28 border-4 border-ivory shadow-[0_20px_50px_-20px_rgba(23,19,15,0.55)] sm:bottom-5 sm:left-5 sm:w-40">
                   <SmartImage
                     image={images.heroChef}
                     sizes="(min-width: 640px) 160px, 112px"
@@ -109,7 +107,7 @@ export function Hero() {
                 </div>
               </div>
 
-              <p className="mt-5 text-[0.625rem] uppercase tracking-[0.18em] text-stone">
+              <p className="mt-4 text-[0.625rem] uppercase tracking-[0.16em] text-stone sm:mt-5 sm:tracking-[0.18em]">
                 Illustrative photography · Fictional venue
               </p>
             </div>

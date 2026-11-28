@@ -15,7 +15,7 @@ export function Logo({ className, light = false, onClick }: LogoProps) {
       onClick={onClick}
       aria-label={`${site.name} — back to top`}
       className={cn(
-        'group inline-flex items-center gap-3 transition-opacity hover:opacity-80',
+        'group inline-flex min-h-11 items-center gap-2.5 py-1.5 transition-opacity hover:opacity-80 sm:gap-3',
         light ? 'text-ivory' : 'text-ink',
         className,
       )}

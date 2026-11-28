@@ -21,7 +21,7 @@ const principles = [
 
 export function About() {
   return (
-    <section id="about" className="py-24 sm:py-28 lg:py-36">
+    <section id="about" className="py-[var(--space-section)]">
       <Container>
         <div className="grid gap-16 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
@@ -36,7 +36,7 @@ export function About() {
                 The room · illustrative
               </div>
 
-              <div className="absolute -bottom-6 -right-4 w-32 border-4 border-ivory shadow-[0_20px_45px_-20px_rgba(23,19,15,0.45)] sm:-right-6 sm:w-44">
+              <div className="absolute -bottom-5 -right-2 w-28 border-4 border-ivory shadow-[0_20px_45px_-20px_rgba(23,19,15,0.45)] sm:-bottom-6 sm:-right-6 sm:w-44">
                 <SmartImage
                   image={images.aboutPrep}
                   sizes="(min-width: 640px) 176px, 128px"
@@ -82,7 +82,7 @@ export function About() {
               </p>
             </div>
 
-            <div className="mt-9 grid gap-6 border-t border-line pt-7 sm:grid-cols-3">
+            <div className="mt-8 grid gap-5 border-t border-line pt-6 sm:mt-9 sm:grid-cols-3 sm:gap-6 sm:pt-7">
               {principles.map((principle, index) => (
                 <div key={principle.title}>
                   <span className="font-display text-2xl text-gold">
@@ -98,8 +98,8 @@ export function About() {
               ))}
             </div>
 
-            <blockquote className="mt-10 border-l border-burgundy/30 pl-5">
-              <p className="font-display text-xl italic leading-snug text-ink-soft sm:text-2xl">
+            <blockquote className="mt-8 border-l-2 border-gold/60 pl-4 sm:mt-10 sm:border-l sm:border-burgundy/30 sm:pl-5">
+              <p className="font-display text-lg italic leading-snug text-ink-soft sm:text-2xl">
                 &ldquo;We are not trying to reinvent French food. We are trying
                 to cook it with care, and then get out of its way.&rdquo;
               </p>

@@ -9,7 +9,8 @@ export function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="relative overflow-hidden bg-burgundy py-24 text-ivory sm:py-28 lg:py-32"
+      data-surface="dark"
+      className="relative overflow-hidden bg-burgundy py-[var(--space-section)] text-ivory"
     >
       <div
         className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_10%,rgba(173,133,81,0.2),transparent_38%),radial-gradient(circle_at_10%_90%,rgba(23,19,15,0.28),transparent_42%)]"
@@ -44,12 +45,12 @@ export function Testimonials() {
           <div className="lg:col-span-8">
             <figure className="border-t border-ivory/20 pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
               <span
-                className="block font-display text-7xl leading-[0.6] text-gold/60"
+                className="block font-display text-6xl leading-[0.6] text-gold/60 sm:text-7xl"
                 aria-hidden="true"
               >
                 &ldquo;
               </span>
-              <blockquote className="mt-6 font-display text-2xl leading-snug text-ivory sm:text-3xl lg:text-[2.15rem]">
+              <blockquote className="mt-4 font-display text-xl leading-snug text-ivory sm:mt-6 sm:text-3xl lg:text-[2.15rem]">
                 {featured.quote}
               </blockquote>
               <figcaption className="mt-7 flex flex-wrap items-center gap-3">
